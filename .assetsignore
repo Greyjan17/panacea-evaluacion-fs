@@ -6,3 +6,8 @@ wrangler.jsonc
 .vercel
 node_modules
 *.md
+.env
+.env.*
+*.env
+credentials
+.claude
