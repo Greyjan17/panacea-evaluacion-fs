@@ -2,6 +2,7 @@
 {
   "name": "sueno-app",
   "compatibility_date": "2026-11-27",
-  "routes": [{ "pattern": "sueno.sermedpa.com", "custom_domain": true }],
+  // sueño.sermedpa.com (con Ñ) es la dirección principal desde 7-dic-2026; sueno.sermedpa.com sigue activa.
+  "routes": [{ "pattern": "xn--sueo-3qa.sermedpa.com", "custom_domain": true }, { "pattern": "sueno.sermedpa.com", "custom_domain": true }],
   "assets": { "directory": "./", "not_found_handling": "single-page-application" }
 }
